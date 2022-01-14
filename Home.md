@@ -6,7 +6,7 @@
 [[提出方法]]
 
 <details>
-<summary>**Java基礎演習問題**</summary>
+<summary>Java基礎演習問題</summary>
 <div>
 
 [[演習問題1]]

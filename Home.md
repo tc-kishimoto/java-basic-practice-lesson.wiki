@@ -22,7 +22,6 @@
 </div>
 </details>
 
-Java応用の演習問題用リポジトリ
 <details>
 <summary>Java応用演習問題集</summary>
 <div>
